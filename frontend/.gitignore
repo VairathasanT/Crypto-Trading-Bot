@@ -1,0 +1,9 @@
+# Node
+frontend/node_modules/
+
+# Python
+_pycache_/
+*.pyc
+
+# Environment
+.env
